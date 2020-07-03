@@ -1,6 +1,6 @@
 # Wikidata maxLag related parameters
 
-## Wikidata toolkit parameters
+## Wikidata toolkit parameters
 
 Wikidata suffers lag and may reject updates in cases the server are overloaded. The [Wikidata Toolkit](https://github.com/Wikidata/Wikidata-Toolkit) on which the ISSNBot is built offers some parameters to cope with this situation, and these parameters are exposed in the command line :
 
