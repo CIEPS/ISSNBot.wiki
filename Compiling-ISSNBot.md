@@ -1,6 +1,6 @@
 # Compiling ISSNBot
 
-## Prerequisites
+## Prerequisites
 
 To compile ISSNBot, you need :
 1. JDK 11
