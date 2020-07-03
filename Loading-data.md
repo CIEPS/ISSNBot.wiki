@@ -19,8 +19,8 @@
 7. View error records in the `error` subfolder, and re-process them if necessary. To reprocess them, use the same batch ID than the initial load:
   1. remove original CSV file from `input` folder
   2. copy `error/<filename>.csv_error_api.csv` in `input` folder
-  3. Find the previous batchId in the `log/issnbot-all.log` by looking for this line: `o.i.i.IssnBot - Initialized batch identifier to : 1396b5592edfe9ba`
-  4. Re-run the command by passing this value to the `batchId` option: `java -Dpassword=xxxxx -jar issnbot-app-<version>-onejar.jar load_issn update batchId=1396b5592edfe9ba`
+  3. Find the previous batchId in the `log/issnbot-all.log` by looking for this line: `o.i.i.IssnBot - Initialized batch identifier to : 1396b5592exxxxxx`
+  4. Re-run the command by passing this value to the `batchId` option: `java -Dpassword=xxxxx -jar issnbot-app-<version>-onejar.jar load_issn update batchId=1396b5592exxxxxx`. Note that the batchId must be 16 characters hexadecimal string.
 
 ## Error records
 
