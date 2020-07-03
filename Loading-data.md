@@ -2,12 +2,20 @@
 
 ## Typical usage scenario
 
+### Run once with no updates
+
 1. Copy an input CSV file in the `input` directory
 2. Run `java -Dpassword=xxxxx -jar issnbot-app-<version>-onejar.jar load_issn`; that command will compute all updates to do by comparing input CSV data with existing Wikidata data, but not send the actual updates;
 3. While running, do `tail -f log/issnbot-all.log` to watch the log
 4. When the command stops, the report is printed in the console and in the log file
 5. Review the expected output in the `output/<filename>_output.csv` file, and review records in error in the `error` folder
+
+### Then rerun with updates
+
 6. If you are happy with the expected output, re-run the command but this time with the `update` flag to send updates to Wikidata : `java -Dpassword=xxxxx -jar issnbot-app-<version>-onejar.jar load_issn update`
+
+### Then reprocess records in errors
+
 7. View error records in the `error` subfolder, and re-process them if necessary. To reprocess them, use the same batch ID than the initial load:
   1. remove original CSV file from `input` folder
   2. copy `error/<filename>.csv_error_api.csv` in `input` folder
@@ -22,7 +30,7 @@ The `error` folder will contain 2 files:
 
 ## Output file
 
-The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page]()
+The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata Update Statuses)
 
 ## Logs
 
