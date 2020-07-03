@@ -30,7 +30,32 @@ The `error` folder will contain 2 files:
 
 ## Output file
 
-The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata-Update-Statuses)
+The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata-Update-Statuses):
+
+1.Time: time the record was processed
+2.ISSN-L: ISSN-L of the record
+3.Wikidata QID: QID of associated Wikidata item
+4. Status: Either
+  - `SUCCESS`
+  - `ERROR API` in case the record produced an error when calling Wikidata API (in this case it will be in the corresponding file in the error folder)
+  - `ERROR DATA` in case the record contains and error in the data (in this case it will be in the corresponding file in the error folder)
+5. Message: The error message if the record was in error, empty otherwise
+6. ISSN-L (P7363): Update status of the ISSN-L property
+7. Label: Update status of the label in Wikidata
+8. Alias: Update status of the alias in Wikidata
+9. Title (P1476): Update status of the title property
+10. Language (P407): Update status of the language property
+11. Place of Publication (P291): Update status of the place of publication property
+12. Official Website (P856): Update status of the official website property. Note this is multivalued, so a global update status is given, with individual update statuses in parenthesis for each value
+13. ISSN1 (P236): Update status for the first ISSN value
+14. ISSN2 (P236): Update status for the second ISSN value
+15. ISSN3 (P236): Update status for the third ISSN value
+16. ISSN4 (P236): Update status for the fourth ISSN value
+17. Cancelled ISSNs (P236): Update status for the cancelled ISSNs values. Note this is multivalued, so a global update status is given, with individual update statuses in parenthesis for each value
+18. Previous values of Place of Publication (P291): Update status for the previously loaded values of place of publication
+19. Previous values of Place of Official Website (P856): Update status for the previously loaded values of official website
+20. Previous values of ISSN (P236): Update status for the previously loaded values of ISSN
+21. Previous Cancelled ISSNs (P236): Update status for the previously loaded values of cancelled ISSNs
 
 ## Logs
 
@@ -41,3 +66,7 @@ The `log` subfolder will contain:
 - `issnbot-report.log`: only the final report message
 
 You may want to clear the log folder before running the bot in case you want to garantee that the log file contain only the log of the last run of the bot.
+
+## Deal with Wikidata maxLag
+
+To deal with Wikidata maxLag, refer to the [available options]().
