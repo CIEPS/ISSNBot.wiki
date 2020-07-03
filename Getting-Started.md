@@ -16,6 +16,7 @@ Once unzipped, you will see:
 - `output`: the default folder in which ISSNBot will write its output files
 - `error`: the default folder in which ISSNBot will copy records in error
 - `documentation`: containing a few documentation files (but the main source of documentation is really this wiki)
+- `parameters`: parameters file to use if you want to save parameters to a file and call the command with `@parameters/load_issn.properties` instead of passing the options on the command line
 
 ## Display the help message
 
@@ -39,6 +40,14 @@ Where:
 - `-Dpassword=` is the password of the Wikidata account to use (by default, [ISSNBot](https://www.wikidata.org/wiki/User:IssnBot), should never be changed)
 - `<command>` is one of the command listed in the help message, typically `load_issn` or `clean_serials`
 - `<options>` is a serie of options to be passed to the command, as listed in the help message, using the `=` character between the option and its value, e.g. `maxLag=6 limit=300 update`
+
+### Using a parameters file
+
+Instead of passing the commands in the command line, you can save them in a properties file under the `parameters` subfolder, and use a reference to that file preceded by the `@` character when invoking the command e.g.:
+
+```
+java -Dpassword=xxxxxxx -jar issnbot-app-<version>-onejar.jar load_issn @parameters/load_issn.properties
+```
 
 ## Typical command line
 
