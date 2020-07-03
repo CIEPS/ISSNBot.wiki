@@ -18,7 +18,7 @@ In addition, ISSNBot adds the following parameter:
 
 ## Time per edits
 
-[Wikidata Toolkit](https://github.com/Wikidata/Wikidata-Toolkit) imposes on us an average time per edit of 2 seconds.
+[Wikidata Toolkit](https://github.com/Wikidata/Wikidata-Toolkit) imposes on us an average time per edit of 2 seconds that you can try to lower by playing with the `averageTimePerEdit` option. This value multiplied by the number of records to load will give you a good estimate of the (minimum) amount of time that the load will take.
 
 ## What you can do
 
