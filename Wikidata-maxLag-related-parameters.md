@@ -8,6 +8,7 @@ Wikidata suffers lag and may reject updates in cases the server are overloaded. 
 - `maxLagFirstWaitTime`: Sets the maxLagFirstWaitTime parameter on Wikidata connection in milliseconds. Defaults to 1000. See http://wikidata.github.io/Wikidata-Toolkit/org/wikidata/wdtk/wikibaseapi/WikibaseDataEditor.html#setMaxLagFirstWaitTime(int)
 - `maxLagBackoffFactor`:Sets the maxLagBackoffFactor parameter on Wikidata connection. Defaults to 1.5. Multiplicator of wait time between each attempt. See http://wikidata.github.io/Wikidata-Toolkit/org/wikidata/wdtk/wikibaseapi/WikibaseDataEditor.html#setMaxLagBackOffFactor(double)
 - `maxLagMaxRetries`: Sets the maxLagmaxRetries parameter on Wikidata connection. Defaults to 14. Number of retries when server is overloaded. See http://wikidata.github.io/Wikidata-Toolkit/org/wikidata/wdtk/wikibaseapi/WikibaseDataEditor.html#setMaxLagMaxRetries(int)
+- `averageTimePerEdit`: Ensures an _average_ time per edit. This needs to be greater than pauseBetweenEdits. This is computed by Wikidata Toolkit after 9 edits. Defaults to 2000.
 
 ## Other ISSNBot behavior
 
