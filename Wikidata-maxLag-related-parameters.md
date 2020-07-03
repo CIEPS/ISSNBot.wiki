@@ -13,5 +13,4 @@ Wikidata suffers lag and may reject updates in cases the server are overloaded. 
 
 In addition, ISSNBot adds the following parameter:
 - `pauseBetweenEdits`:Ensures the bot waits a given number of milliseconds between each call to the API. Wikidata Java API ensures an _average_ time between edits, defaulting to 2000ms, but computed in a window of 9 edits, and calls may be rejected before that. Set this value lower than 2000. Defaults to 1000.
-
-And in addition, if a Wikidata API call fails after `maxLagMaxRetries` retries, the ISSNBot itself will attempt calling the API again, up to 5 times. This number is not configurable. If after 5 attempts the edit is not made, then the record is considered in error.  
+- And in addition, if a Wikidata API call fails after `maxLagMaxRetries` retries, the ISSNBot itself will attempt calling the API again, up to 5 times. This number is not configurable. If after 5 attempts the edit is not made, then the record is considered in error.  
