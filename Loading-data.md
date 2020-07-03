@@ -69,4 +69,4 @@ You may want to clear the log folder before running the bot in case you want to 
 
 ## Deal with Wikidata maxLag
 
-To deal with Wikidata maxLag, refer to the [available options]().
+To deal with Wikidata maxLag, refer to the [available options](Wikidata-maxLag-related-parameters).
