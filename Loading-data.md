@@ -30,7 +30,7 @@ The `error` folder will contain 2 files:
 
 ## Output file
 
-The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata Update Statuses)
+The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata-Update-Statuses)
 
 ## Logs
 
