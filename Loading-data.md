@@ -32,13 +32,13 @@ The `error` folder will contain 2 files:
 
 The `output` folder will contain one CSV file per input CSV file, with the following columns; the status of each column is documented in the [Wikidata Update Statuses page](Wikidata-Update-Statuses):
 
-1.Time: time the record was processed
-2.ISSN-L: ISSN-L of the record
-3.Wikidata QID: QID of associated Wikidata item
+1. Time: time the record was processed
+2. ISSN-L: ISSN-L of the record
+3. Wikidata QID: QID of associated Wikidata item
 4. Status: Either
-  - `SUCCESS`
-  - `ERROR API` in case the record produced an error when calling Wikidata API (in this case it will be in the corresponding file in the error folder)
-  - `ERROR DATA` in case the record contains and error in the data (in this case it will be in the corresponding file in the error folder)
+   - `SUCCESS`
+   - `ERROR API` in case the record produced an error when calling Wikidata API (in this case it will be in the corresponding file in the error folder)
+   - `ERROR DATA` in case the record contains and error in the data (in this case it will be in the corresponding file in the error folder)
 5. Message: The error message if the record was in error, empty otherwise
 6. ISSN-L (P7363): Update status of the ISSN-L property
 7. Label: Update status of the label in Wikidata
@@ -67,6 +67,6 @@ The `log` subfolder will contain:
 
 You may want to clear the log folder before running the bot in case you want to garantee that the log file contain only the log of the last run of the bot.
 
-## Deal with Wikidata maxLag
+## Deal with Wikidata maxLag
 
 To deal with Wikidata maxLag, refer to the [available options](Wikidata-maxLag-related-parameters).
