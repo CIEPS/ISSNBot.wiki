@@ -70,3 +70,29 @@ You may want to clear the log folder before running the bot in case you want to 
 ## Deal with Wikidata maxLag
 
 To deal with Wikidata maxLag, refer to the [available options](Wikidata-maxLag-related-parameters).
+
+## Other options
+
+Look at the help message of the ISSNBot for a full description of the options.
+- You can customize the input, output and error folders.
+- You can set a maximum limit of rows to be processed with `limit=500`
+- You can set the `batchId` in which the updates will be tracked in EditGroups
+
+## Undoing using EditGroups
+
+ISSNBot was registered in the [EditGroups tool](https://editgroups.toolforge.org/), a tool that can rollback edits in Wikidata. Everytime the bot is run, it generates a new batchId with this code, unless a batchId value is provided in the command line:
+
+```
+Long.toString((new Random()).nextLong(), 16).replace("-", "");
+```
+
+If you want to undo a load, the simplest way to do is:
+1. Look in the output CSV file and look for one the Wikidata QID that was updated
+2. Go to the corresponding Wikidata item page https://www.wikidata.org/wiki/Qxxxxxxxxx
+3. Go to the Page History
+4. Look for the ISSNBot modification in the history, and click on the "details" link at the end of the message
+5. This will bring you to the EditGroups tool where you can Undo all modifications tracked in this batch
+
+Alternatively, you can go to https://editgroups.toolforge.org/?tool=ISSNBot to see all modifications performed by ISSNBot
+
+Alternativaly, if you know a batch ID, you can go to https://editgroups.toolforge.org/b/ISSNBot/xxxxxxxxxxxxxxxx/
