@@ -5,6 +5,10 @@
 - Input format: to get an example of the input CSV format, look under the `documentation` folder of the release, where a sample is provided;
 - Wikidata data model : a separate page depicts the target [Wikidata data model for ISSNbot](ISSN-Bot-data-model)
 
+## How is it imported?
+
+The precise update algorithms are documented in the Algorithm page.
+
 ## Typical usage scenario
 
 ### Run once with no updates
