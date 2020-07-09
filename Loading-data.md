@@ -7,7 +7,7 @@
 
 ## How is it imported?
 
-The precise update algorithms are documented in the Algorithm page.
+The precise update algorithms are documented in the [Algorithm page](ISSNBot-update-algorithm).
 
 ## Typical usage scenario
 
