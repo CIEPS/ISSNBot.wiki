@@ -15,12 +15,12 @@ The ISSN-L processing is relatively straightforward because it does not hold the
 
 Label is created if it does not already exists.
 - If lang code is mul or mis, don't do anything.
-- If there is no title in the provided language, and the title does not exists as an alias, add it as a label
+- If there is no label in the provided language, and the title value does not exists as an alias, add it as a label
 
 
 ## Alias
 
-Label is created if it does not already exists.
+Alias is created if it does not already exists.
 - If lang code is mul or mis, don't do anything.
 - If the ISSN title does not exist in the provided language neither as a label nor as an alias, add it as an alias
 
@@ -48,13 +48,13 @@ Title and Language processing are similar:
 - Otherwise (same value exists, with ISSN reference having correct value), don't do anything.
 
 
-## Place of publication (P291)
+## Country of origina (P495)
 
-The place of publication processing is specific in that we consider that the place of publication can change over time in ISSN register and history should be tracked by deprecating previous values:
+The country of origin processing is specific in that we consider that the place of publication can change over time in ISSN register and history should be tracked by deprecating previous values:
 - If the provided country code cannot be translated to a Wikidata QID, then this is an error.
-- If a place of publication with the same value does not exist, then:
-  - Create a new place of publication statement on the item, with an ISSN reference.
-  - Any other existing non-deprecated place of publication statements on the item with an ISSN reference (and a difference value) are marked as deprecated.
+- If a country of origin with the same value does not exist, then:
+  - Create a new country of origin statement on the item, with an ISSN reference.
+  - Any other existing non-deprecated country of origin statements on the item with an ISSN reference (and a difference value) are marked as deprecated.
 - Otherwise, if the existing value is the same but does not have proper ISSN reference, add ISSN reference on the existing statement.
 - Otherwise, if the existing value already have an ISSN reference, but with a different ISSN, update the reference to the new reference ISSN.
 - Otherwise (same value exists, with ISSN reference having correct value), don't do anything.
