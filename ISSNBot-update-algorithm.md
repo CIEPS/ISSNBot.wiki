@@ -48,7 +48,7 @@ Title and Language processing are similar:
 - Otherwise (same value exists, with ISSN reference having correct value), don't do anything.
 
 
-## Country of origina (P495)
+## Country of origin (P495)
 
 The country of origin processing is specific in that we consider that the place of publication can change over time in ISSN register and history should be tracked by deprecating previous values:
 - If the provided country code cannot be translated to a Wikidata QID, then this is an error.
