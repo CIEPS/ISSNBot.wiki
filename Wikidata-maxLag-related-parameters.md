@@ -22,7 +22,7 @@ In addition, ISSNBot adds the following parameter:
 
 ## What you can do
 
-### To deal with maxLag
+### To deal with maxLag
 
 - Monitor the value of maxLag at https://www.wikidata.org/w/api.php?action=query&titles=MediaWiki&format=json&maxlag=-1
 - Try to run the bot at night
